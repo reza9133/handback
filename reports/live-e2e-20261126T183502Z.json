@@ -1,0 +1,1937 @@
+{
+  "started": "2026-11-26T17:34:06Z",
+  "finished": "2026-11-26T18:35:02Z",
+  "contract": "0xEB9cBe5C44D4d54E2127193cDF6e18E1212D074B",
+  "fixture_base_url": "https://raw.githubusercontent.com/reza9133/handback/c72e5d70c6ba659b2f7499dd9239d2ca41716214/fixtures/live/",
+  "environment": {
+    "python": "3.12.16",
+    "platform": "Linux-6.8.0-1070-azure-x86_64-with-glibc2.41",
+    "network": "studionet",
+    "git_commit": "c72e5d70c6ba659b2f7499dd9239d2ca41716214",
+    "contract_sha256": "0b3f399d0c17f1fc33d5f985a97cb15a028718e394315b51b1def873cd1824c2",
+    "genlayer-py": "0.19.2",
+    "genlayer-test": "not installed",
+    "contract_version": "0.1.0"
+  },
+  "passed": 127,
+  "failed": 0,
+  "fatal": "",
+  "checks": [
+    {
+      "name": "contract answers get_info as Handback",
+      "passed": true,
+      "expected": "Handback",
+      "observed": "Handback",
+      "section": "0. Preflight"
+    },
+    {
+      "name": "owner holds enough GEN (0.03180)",
+      "passed": true,
+      "expected": ">= 31800000000000000",
+      "observed": "61665823999975251",
+      "section": "1. Funding"
+    },
+    {
+      "name": "holder holds enough GEN (0.04200)",
+      "passed": true,
+      "expected": ">= 42000000000000000",
+      "observed": "81507995999978367",
+      "section": "1. Funding"
+    },
+    {
+      "name": "stranger holds enough GEN (0.03000)",
+      "passed": true,
+      "expected": ">= 30000000000000000",
+      "observed": "59135091999990712",
+      "section": "1. Funding"
+    },
+    {
+      "name": "an owner cannot lend to itself: rejected",
+      "passed": true,
+      "expected": "FINISHED_WITH_ERROR (or refused at submission)",
+      "observed": "FINISHED_WITH_ERROR",
+      "section": "2. Offers"
+    },
+    {
+      "name": "an owner cannot lend to itself: books unchanged",
+      "passed": true,
+      "expected": "unchanged",
+      "observed": "unchanged",
+      "section": "2. Offers"
+    },
+    {
+      "name": "loan A is offered with the committed terms",
+      "passed": true,
+      "expected": "offered, caps/deposit/stake/hash as sent",
+      "observed": "offered",
+      "section": "2. Offers"
+    },
+    {
+      "name": "loan B is offered with the committed terms",
+      "passed": true,
+      "expected": "offered, caps/deposit/stake/hash as sent",
+      "observed": "offered",
+      "section": "2. Offers"
+    },
+    {
+      "name": "loan C is offered with the committed terms",
+      "passed": true,
+      "expected": "offered, caps/deposit/stake/hash as sent",
+      "observed": "offered",
+      "section": "2. Offers"
+    },
+    {
+      "name": "loan D is offered with the committed terms",
+      "passed": true,
+      "expected": "offered, caps/deposit/stake/hash as sent",
+      "observed": "offered",
+      "section": "2. Offers"
+    },
+    {
+      "name": "loan E is offered with the committed terms",
+      "passed": true,
+      "expected": "offered, caps/deposit/stake/hash as sent",
+      "observed": "offered",
+      "section": "2. Offers"
+    },
+    {
+      "name": "loan F is offered with the committed terms",
+      "passed": true,
+      "expected": "offered, caps/deposit/stake/hash as sent",
+      "observed": "offered",
+      "section": "2. Offers"
+    },
+    {
+      "name": "one stake locked per offer (change since run start)",
+      "passed": true,
+      "expected": "1800000000000000",
+      "observed": "1800000000000000",
+      "section": "2. Offers"
+    },
+    {
+      "name": "owner credit fully allocated",
+      "passed": true,
+      "expected": "0",
+      "observed": "0",
+      "section": "2. Offers"
+    },
+    {
+      "name": "a stranger cannot accept someone else's offer: rejected",
+      "passed": true,
+      "expected": "FINISHED_WITH_ERROR (or refused at submission)",
+      "observed": "FINISHED_WITH_ERROR",
+      "section": "3. Acceptance"
+    },
+    {
+      "name": "a stranger cannot accept someone else's offer: books unchanged",
+      "passed": true,
+      "expected": "unchanged",
+      "observed": "unchanged",
+      "section": "3. Acceptance"
+    },
+    {
+      "name": "accepting with the wrong inventory hash: rejected",
+      "passed": true,
+      "expected": "FINISHED_WITH_ERROR (or refused at submission)",
+      "observed": "FINISHED_WITH_ERROR",
+      "section": "3. Acceptance"
+    },
+    {
+      "name": "accepting with the wrong inventory hash: books unchanged",
+      "passed": true,
+      "expected": "unchanged",
+      "observed": "unchanged",
+      "section": "3. Acceptance"
+    },
+    {
+      "name": "loan A is active",
+      "passed": true,
+      "expected": "active",
+      "observed": "active",
+      "section": "3. Acceptance"
+    },
+    {
+      "name": "loan B is active",
+      "passed": true,
+      "expected": "active",
+      "observed": "active",
+      "section": "3. Acceptance"
+    },
+    {
+      "name": "loan C is active",
+      "passed": true,
+      "expected": "active",
+      "observed": "active",
+      "section": "3. Acceptance"
+    },
+    {
+      "name": "loan D is active",
+      "passed": true,
+      "expected": "active",
+      "observed": "active",
+      "section": "3. Acceptance"
+    },
+    {
+      "name": "loan E is active",
+      "passed": true,
+      "expected": "active",
+      "observed": "active",
+      "section": "3. Acceptance"
+    },
+    {
+      "name": "loan F is active",
+      "passed": true,
+      "expected": "active",
+      "observed": "active",
+      "section": "3. Acceptance"
+    },
+    {
+      "name": "one deposit locked per loan (change since run start)",
+      "passed": true,
+      "expected": "12000000000000000",
+      "observed": "12000000000000000",
+      "section": "3. Acceptance"
+    },
+    {
+      "name": "accepting an already active loan: rejected",
+      "passed": true,
+      "expected": "FINISHED_WITH_ERROR (or refused at submission)",
+      "observed": "FINISHED_WITH_ERROR",
+      "section": "3. Acceptance"
+    },
+    {
+      "name": "accepting an already active loan: books unchanged",
+      "passed": true,
+      "expected": "unchanged",
+      "observed": "unchanged",
+      "section": "3. Acceptance"
+    },
+    {
+      "name": "the owner cannot hand back on the holder's behalf: rejected",
+      "passed": true,
+      "expected": "FINISHED_WITH_ERROR (or refused at submission)",
+      "observed": "FINISHED_WITH_ERROR",
+      "section": "4. Return and release"
+    },
+    {
+      "name": "the owner cannot hand back on the holder's behalf: books unchanged",
+      "passed": true,
+      "expected": "unchanged",
+      "observed": "unchanged",
+      "section": "4. Return and release"
+    },
+    {
+      "name": "a report needs both a URL and a hash: rejected",
+      "passed": true,
+      "expected": "FINISHED_WITH_ERROR (or refused at submission)",
+      "observed": "FINISHED_WITH_ERROR",
+      "section": "4. Return and release"
+    },
+    {
+      "name": "a report needs both a URL and a hash: books unchanged",
+      "passed": true,
+      "expected": "unchanged",
+      "observed": "unchanged",
+      "section": "4. Return and release"
+    },
+    {
+      "name": "handing back twice: rejected",
+      "passed": true,
+      "expected": "FINISHED_WITH_ERROR (or refused at submission)",
+      "observed": "FINISHED_WITH_ERROR",
+      "section": "4. Return and release"
+    },
+    {
+      "name": "handing back twice: books unchanged",
+      "passed": true,
+      "expected": "unchanged",
+      "observed": "unchanged",
+      "section": "4. Return and release"
+    },
+    {
+      "name": "a stranger cannot release a deposit: rejected",
+      "passed": true,
+      "expected": "FINISHED_WITH_ERROR (or refused at submission)",
+      "observed": "FINISHED_WITH_ERROR",
+      "section": "4. Return and release"
+    },
+    {
+      "name": "a stranger cannot release a deposit: books unchanged",
+      "passed": true,
+      "expected": "unchanged",
+      "observed": "unchanged",
+      "section": "4. Return and release"
+    },
+    {
+      "name": "the holder cannot release its own deposit: rejected",
+      "passed": true,
+      "expected": "FINISHED_WITH_ERROR (or refused at submission)",
+      "observed": "FINISHED_WITH_ERROR",
+      "section": "4. Return and release"
+    },
+    {
+      "name": "the holder cannot release its own deposit: books unchanged",
+      "passed": true,
+      "expected": "unchanged",
+      "observed": "unchanged",
+      "section": "4. Return and release"
+    },
+    {
+      "name": "loan A records the return",
+      "passed": true,
+      "expected": "returned_at > 0",
+      "observed": "1795715301",
+      "section": "4. Return and release"
+    },
+    {
+      "name": "loan B records the return",
+      "passed": true,
+      "expected": "returned_at > 0",
+      "observed": "1795715343",
+      "section": "4. Return and release"
+    },
+    {
+      "name": "loan C records the return",
+      "passed": true,
+      "expected": "returned_at > 0",
+      "observed": "1795715387",
+      "section": "4. Return and release"
+    },
+    {
+      "name": "loan D records the return",
+      "passed": true,
+      "expected": "returned_at > 0",
+      "observed": "1795715427",
+      "section": "4. Return and release"
+    },
+    {
+      "name": "loan E records the return",
+      "passed": true,
+      "expected": "returned_at > 0",
+      "observed": "1795715466",
+      "section": "4. Return and release"
+    },
+    {
+      "name": "loan A holder report is committed at hand-back",
+      "passed": true,
+      "expected": "0xee0fc544b1c9724d16ac5ee3b1e7d8e111f01f024eb1f29c7db9d14b89f99e8d",
+      "observed": "0xee0fc544b1c9724d16ac5ee3b1e7d8e111f01f024eb1f29c7db9d14b89f99e8d",
+      "section": "4. Return and release"
+    },
+    {
+      "name": "loan B holder report is committed at hand-back",
+      "passed": true,
+      "expected": "0x849fe5fee06c722cfcdd86e7d74899ea4d1bca481110588c19c4d81af9502f2d",
+      "observed": "0x849fe5fee06c722cfcdd86e7d74899ea4d1bca481110588c19c4d81af9502f2d",
+      "section": "4. Return and release"
+    },
+    {
+      "name": "loan C holder report is committed at hand-back",
+      "passed": true,
+      "expected": "0x849fe5fee06c722cfcdd86e7d74899ea4d1bca481110588c19c4d81af9502f2d",
+      "observed": "0x849fe5fee06c722cfcdd86e7d74899ea4d1bca481110588c19c4d81af9502f2d",
+      "section": "4. Return and release"
+    },
+    {
+      "name": "loan D holder report is committed at hand-back",
+      "passed": true,
+      "expected": "0x849fe5fee06c722cfcdd86e7d74899ea4d1bca481110588c19c4d81af9502f2d",
+      "observed": "0x849fe5fee06c722cfcdd86e7d74899ea4d1bca481110588c19c4d81af9502f2d",
+      "section": "4. Return and release"
+    },
+    {
+      "name": "loan E settled by owner release",
+      "passed": true,
+      "expected": "settled / released_by_owner / 0 deducted",
+      "observed": "settled / released_by_owner / 0",
+      "section": "4. Return and release"
+    },
+    {
+      "name": "claiming before the due date without a return: rejected",
+      "passed": true,
+      "expected": "FINISHED_WITH_ERROR (or refused at submission)",
+      "observed": "FINISHED_WITH_ERROR",
+      "section": "5. Claims"
+    },
+    {
+      "name": "claiming before the due date without a return: books unchanged",
+      "passed": true,
+      "expected": "unchanged",
+      "observed": "unchanged",
+      "section": "5. Claims"
+    },
+    {
+      "name": "the holder cannot file a claim: rejected",
+      "passed": true,
+      "expected": "FINISHED_WITH_ERROR (or refused at submission)",
+      "observed": "FINISHED_WITH_ERROR",
+      "section": "5. Claims"
+    },
+    {
+      "name": "the holder cannot file a claim: books unchanged",
+      "passed": true,
+      "expected": "unchanged",
+      "observed": "unchanged",
+      "section": "5. Claims"
+    },
+    {
+      "name": "claiming an item that does not exist: rejected",
+      "passed": true,
+      "expected": "FINISHED_WITH_ERROR (or refused at submission)",
+      "observed": "FINISHED_WITH_ERROR",
+      "section": "5. Claims"
+    },
+    {
+      "name": "claiming an item that does not exist: books unchanged",
+      "passed": true,
+      "expected": "unchanged",
+      "observed": "unchanged",
+      "section": "5. Claims"
+    },
+    {
+      "name": "an empty claim: rejected",
+      "passed": true,
+      "expected": "FINISHED_WITH_ERROR (or refused at submission)",
+      "observed": "FINISHED_WITH_ERROR",
+      "section": "5. Claims"
+    },
+    {
+      "name": "an empty claim: books unchanged",
+      "passed": true,
+      "expected": "unchanged",
+      "observed": "unchanged",
+      "section": "5. Claims"
+    },
+    {
+      "name": "loan A claim recorded",
+      "passed": true,
+      "expected": "claimed [2, 3, 4, 5]",
+      "observed": "claimed [2, 3, 4, 5]",
+      "section": "5. Claims"
+    },
+    {
+      "name": "loan B claim recorded",
+      "passed": true,
+      "expected": "claimed [1, 2]",
+      "observed": "claimed [1, 2]",
+      "section": "5. Claims"
+    },
+    {
+      "name": "loan C claim recorded",
+      "passed": true,
+      "expected": "claimed [1, 2]",
+      "observed": "claimed [1, 2]",
+      "section": "5. Claims"
+    },
+    {
+      "name": "the owner cannot claim twice: rejected",
+      "passed": true,
+      "expected": "FINISHED_WITH_ERROR (or refused at submission)",
+      "observed": "FINISHED_WITH_ERROR",
+      "section": "5. Claims"
+    },
+    {
+      "name": "the owner cannot claim twice: books unchanged",
+      "passed": true,
+      "expected": "unchanged",
+      "observed": "unchanged",
+      "section": "5. Claims"
+    },
+    {
+      "name": "the holder cannot attach a second report: rejected",
+      "passed": true,
+      "expected": "FINISHED_WITH_ERROR (or refused at submission)",
+      "observed": "FINISHED_WITH_ERROR",
+      "section": "5. Claims"
+    },
+    {
+      "name": "the holder cannot attach a second report: books unchanged",
+      "passed": true,
+      "expected": "unchanged",
+      "observed": "unchanged",
+      "section": "5. Claims"
+    },
+    {
+      "name": "the owner cannot respond for the holder: rejected",
+      "passed": true,
+      "expected": "FINISHED_WITH_ERROR (or refused at submission)",
+      "observed": "FINISHED_WITH_ERROR",
+      "section": "6. Responses"
+    },
+    {
+      "name": "the owner cannot respond for the holder: books unchanged",
+      "passed": true,
+      "expected": "unchanged",
+      "observed": "unchanged",
+      "section": "6. Responses"
+    },
+    {
+      "name": "accepting an item that was never claimed: rejected",
+      "passed": true,
+      "expected": "FINISHED_WITH_ERROR (or refused at submission)",
+      "observed": "FINISHED_WITH_ERROR",
+      "section": "6. Responses"
+    },
+    {
+      "name": "accepting an item that was never claimed: books unchanged",
+      "passed": true,
+      "expected": "unchanged",
+      "observed": "unchanged",
+      "section": "6. Responses"
+    },
+    {
+      "name": "loan A disputed items",
+      "passed": true,
+      "expected": "[2, 3, 4]",
+      "observed": "[2, 3, 4]",
+      "section": "6. Responses"
+    },
+    {
+      "name": "loan B disputed items",
+      "passed": true,
+      "expected": "[1, 2]",
+      "observed": "[1, 2]",
+      "section": "6. Responses"
+    },
+    {
+      "name": "loan C disputed items",
+      "passed": true,
+      "expected": "[1, 2]",
+      "observed": "[1, 2]",
+      "section": "6. Responses"
+    },
+    {
+      "name": "responding twice: rejected",
+      "passed": true,
+      "expected": "FINISHED_WITH_ERROR (or refused at submission)",
+      "observed": "FINISHED_WITH_ERROR",
+      "section": "6. Responses"
+    },
+    {
+      "name": "responding twice: books unchanged",
+      "passed": true,
+      "expected": "unchanged",
+      "observed": "unchanged",
+      "section": "6. Responses"
+    },
+    {
+      "name": "a stranger cannot request a review: rejected",
+      "passed": true,
+      "expected": "FINISHED_WITH_ERROR (or refused at submission)",
+      "observed": "FINISHED_WITH_ERROR",
+      "section": "6. Responses"
+    },
+    {
+      "name": "a stranger cannot request a review: books unchanged",
+      "passed": true,
+      "expected": "unchanged",
+      "observed": "unchanged",
+      "section": "6. Responses"
+    },
+    {
+      "name": "loan A ruled 'ruled'",
+      "passed": true,
+      "expected": "ruled",
+      "observed": "ruled (confidence 95, owner_attempt=no, holder_attempt=no, reason=-)",
+      "section": "7. Validator review"
+    },
+    {
+      "name": "loan B ruled 'owner_foul'",
+      "passed": true,
+      "expected": "owner_foul",
+      "observed": "owner_foul (confidence 94, owner_attempt=yes, holder_attempt=no, reason=-)",
+      "section": "7. Validator review"
+    },
+    {
+      "name": "loan C ruled 'owner_evidence_tampered'",
+      "passed": true,
+      "expected": "owner_evidence_tampered",
+      "observed": "owner_evidence_tampered (confidence 0, owner_attempt=-, holder_attempt=-, reason=owner:hash_mismatch)",
+      "section": "7. Validator review"
+    },
+    {
+      "name": "loan A: only item I2 is ruled damaged (I3 pre-existing, I4 ordinary wear)",
+      "passed": true,
+      "expected": "2",
+      "observed": "2",
+      "section": "7. Validator review"
+    },
+    {
+      "name": "loan C: the mismatch is blamed on the owner's report",
+      "passed": true,
+      "expected": "owner:hash_mismatch",
+      "observed": "owner:hash_mismatch",
+      "section": "7. Validator review"
+    },
+    {
+      "name": "a decisive ruling cannot be re-rolled: rejected",
+      "passed": true,
+      "expected": "FINISHED_WITH_ERROR (or refused at submission)",
+      "observed": "FINISHED_WITH_ERROR",
+      "section": "7. Validator review"
+    },
+    {
+      "name": "a decisive ruling cannot be re-rolled: books unchanged",
+      "passed": true,
+      "expected": "unchanged",
+      "observed": "unchanged",
+      "section": "7. Validator review"
+    },
+    {
+      "name": "the owner cannot withdraw a ruled claim: rejected",
+      "passed": true,
+      "expected": "FINISHED_WITH_ERROR (or refused at submission)",
+      "observed": "FINISHED_WITH_ERROR",
+      "section": "7. Validator review"
+    },
+    {
+      "name": "the owner cannot withdraw a ruled claim: books unchanged",
+      "passed": true,
+      "expected": "unchanged",
+      "observed": "unchanged",
+      "section": "7. Validator review"
+    },
+    {
+      "name": "loan A settled as 'review_ruled'",
+      "passed": true,
+      "expected": "settled / review_ruled",
+      "observed": "settled / review_ruled",
+      "section": "8. Settlement of reviewed loans"
+    },
+    {
+      "name": "loan A deducted exactly the agreed caps",
+      "passed": true,
+      "expected": "450000000000000 wei, items [2, 5]",
+      "observed": "450000000000000 wei, items [2, 5]",
+      "section": "8. Settlement of reviewed loans"
+    },
+    {
+      "name": "loan A returned the rest of the deposit",
+      "passed": true,
+      "expected": "1550000000000000",
+      "observed": "1550000000000000",
+      "section": "8. Settlement of reviewed loans"
+    },
+    {
+      "name": "loan A stake forfeited: False",
+      "passed": true,
+      "expected": "0",
+      "observed": "0",
+      "section": "8. Settlement of reviewed loans"
+    },
+    {
+      "name": "loan B settled as 'review_owner_foul'",
+      "passed": true,
+      "expected": "settled / review_owner_foul",
+      "observed": "settled / review_owner_foul",
+      "section": "8. Settlement of reviewed loans"
+    },
+    {
+      "name": "loan B deducted exactly the agreed caps",
+      "passed": true,
+      "expected": "0 wei, items []",
+      "observed": "0 wei, items []",
+      "section": "8. Settlement of reviewed loans"
+    },
+    {
+      "name": "loan B returned the rest of the deposit",
+      "passed": true,
+      "expected": "2000000000000000",
+      "observed": "2000000000000000",
+      "section": "8. Settlement of reviewed loans"
+    },
+    {
+      "name": "loan B stake forfeited: False",
+      "passed": true,
+      "expected": "0",
+      "observed": "0",
+      "section": "8. Settlement of reviewed loans"
+    },
+    {
+      "name": "loan C settled as 'review_owner_evidence_tampered'",
+      "passed": true,
+      "expected": "settled / review_owner_evidence_tampered",
+      "observed": "settled / review_owner_evidence_tampered",
+      "section": "8. Settlement of reviewed loans"
+    },
+    {
+      "name": "loan C deducted exactly the agreed caps",
+      "passed": true,
+      "expected": "0 wei, items []",
+      "observed": "0 wei, items []",
+      "section": "8. Settlement of reviewed loans"
+    },
+    {
+      "name": "loan C returned the rest of the deposit",
+      "passed": true,
+      "expected": "2000000000000000",
+      "observed": "2000000000000000",
+      "section": "8. Settlement of reviewed loans"
+    },
+    {
+      "name": "loan C stake forfeited: True",
+      "passed": true,
+      "expected": "300000000000000",
+      "observed": "300000000000000",
+      "section": "8. Settlement of reviewed loans"
+    },
+    {
+      "name": "settling a second time: rejected",
+      "passed": true,
+      "expected": "FINISHED_WITH_ERROR (or refused at submission)",
+      "observed": "FINISHED_WITH_ERROR",
+      "section": "8. Settlement of reviewed loans"
+    },
+    {
+      "name": "settling a second time: books unchanged",
+      "passed": true,
+      "expected": "unchanged",
+      "observed": "unchanged",
+      "section": "8. Settlement of reviewed loans"
+    },
+    {
+      "name": "a settled loan cannot be reviewed again: rejected",
+      "passed": true,
+      "expected": "FINISHED_WITH_ERROR (or refused at submission)",
+      "observed": "FINISHED_WITH_ERROR",
+      "section": "8. Settlement of reviewed loans"
+    },
+    {
+      "name": "a settled loan cannot be reviewed again: books unchanged",
+      "passed": true,
+      "expected": "unchanged",
+      "observed": "unchanged",
+      "section": "8. Settlement of reviewed loans"
+    },
+    {
+      "name": "loan F claim recorded with a response deadline",
+      "passed": true,
+      "expected": "items [3], respond_by set",
+      "observed": "[3], respond_by=1795717790",
+      "section": "9. Silent holder and unclaimed loan"
+    },
+    {
+      "name": "reviewing before the response window ends: rejected",
+      "passed": true,
+      "expected": "FINISHED_WITH_ERROR (or refused at submission)",
+      "observed": "FINISHED_WITH_ERROR",
+      "section": "9. Silent holder and unclaimed loan"
+    },
+    {
+      "name": "reviewing before the response window ends: books unchanged",
+      "passed": true,
+      "expected": "unchanged",
+      "observed": "unchanged",
+      "section": "9. Silent holder and unclaimed loan"
+    },
+    {
+      "name": "settling loan D while its claim window is open: rejected",
+      "passed": true,
+      "expected": "FINISHED_WITH_ERROR (or refused at submission)",
+      "observed": "FINISHED_WITH_ERROR",
+      "section": "9. Silent holder and unclaimed loan"
+    },
+    {
+      "name": "settling loan D while its claim window is open: books unchanged",
+      "passed": true,
+      "expected": "unchanged",
+      "observed": "unchanged",
+      "section": "9. Silent holder and unclaimed loan"
+    },
+    {
+      "name": "loan D settled as 'no_claim_deposit_returned'",
+      "passed": true,
+      "expected": "settled / no_claim_deposit_returned",
+      "observed": "settled / no_claim_deposit_returned",
+      "section": "9. Silent holder and unclaimed loan"
+    },
+    {
+      "name": "loan D deducted exactly the agreed caps",
+      "passed": true,
+      "expected": "0 wei, items []",
+      "observed": "0 wei, items []",
+      "section": "9. Silent holder and unclaimed loan"
+    },
+    {
+      "name": "loan D returned the rest of the deposit",
+      "passed": true,
+      "expected": "2000000000000000",
+      "observed": "2000000000000000",
+      "section": "9. Silent holder and unclaimed loan"
+    },
+    {
+      "name": "loan D stake forfeited: False",
+      "passed": true,
+      "expected": "0",
+      "observed": "0",
+      "section": "9. Silent holder and unclaimed loan"
+    },
+    {
+      "name": "responding after the window: rejected",
+      "passed": true,
+      "expected": "FINISHED_WITH_ERROR (or refused at submission)",
+      "observed": "FINISHED_WITH_ERROR",
+      "section": "9. Silent holder and unclaimed loan"
+    },
+    {
+      "name": "responding after the window: books unchanged",
+      "passed": true,
+      "expected": "unchanged",
+      "observed": "unchanged",
+      "section": "9. Silent holder and unclaimed loan"
+    },
+    {
+      "name": "loan F ruled 'ruled'",
+      "passed": true,
+      "expected": "ruled",
+      "observed": "ruled (confidence 99, owner_attempt=no, holder_attempt=no, reason=-)",
+      "section": "9. Silent holder and unclaimed loan"
+    },
+    {
+      "name": "loan F: the unanswered claim is ruled on item I3 alone",
+      "passed": true,
+      "expected": "4",
+      "observed": "4",
+      "section": "9. Silent holder and unclaimed loan"
+    },
+    {
+      "name": "loan F settled as 'review_ruled'",
+      "passed": true,
+      "expected": "settled / review_ruled",
+      "observed": "settled / review_ruled",
+      "section": "9. Silent holder and unclaimed loan"
+    },
+    {
+      "name": "loan F deducted exactly the agreed caps",
+      "passed": true,
+      "expected": "250000000000000 wei, items [3]",
+      "observed": "250000000000000 wei, items [3]",
+      "section": "9. Silent holder and unclaimed loan"
+    },
+    {
+      "name": "loan F returned the rest of the deposit",
+      "passed": true,
+      "expected": "1750000000000000",
+      "observed": "1750000000000000",
+      "section": "9. Silent holder and unclaimed loan"
+    },
+    {
+      "name": "loan F stake forfeited: False",
+      "passed": true,
+      "expected": "0",
+      "observed": "0",
+      "section": "9. Silent holder and unclaimed loan"
+    },
+    {
+      "name": "owner ledger credit equals the sum of loan outcomes",
+      "passed": true,
+      "expected": "2200000000000000",
+      "observed": "2200000000000000",
+      "section": "10. Conservation"
+    },
+    {
+      "name": "holder ledger credit equals the sum of loan outcomes",
+      "passed": true,
+      "expected": "11600000000000000",
+      "observed": "11600000000000000",
+      "section": "10. Conservation"
+    },
+    {
+      "name": "all deposited value is accounted for between the two sides",
+      "passed": true,
+      "expected": "13800000000000000",
+      "observed": "13800000000000000",
+      "section": "10. Conservation"
+    },
+    {
+      "name": "nothing from this run is still locked (change since run start)",
+      "passed": true,
+      "expected": "0",
+      "observed": "0",
+      "section": "10. Conservation"
+    },
+    {
+      "name": "contract balance covers every liability",
+      "passed": true,
+      "expected": "True",
+      "observed": "True",
+      "section": "10. Conservation"
+    },
+    {
+      "name": "owner received 2200000000000000 wei",
+      "passed": true,
+      "expected": "2200000000000000",
+      "observed": "2200000000000000",
+      "section": "11. Native GEN withdrawals"
+    },
+    {
+      "name": "owner ledger credit cleared",
+      "passed": true,
+      "expected": "0",
+      "observed": "0",
+      "section": "11. Native GEN withdrawals"
+    },
+    {
+      "name": "holder received 11600000000000000 wei",
+      "passed": true,
+      "expected": "11600000000000000",
+      "observed": "11600000000000000",
+      "section": "11. Native GEN withdrawals"
+    },
+    {
+      "name": "holder ledger credit cleared",
+      "passed": true,
+      "expected": "0",
+      "observed": "0",
+      "section": "11. Native GEN withdrawals"
+    },
+    {
+      "name": "a stranger has nothing to withdraw: rejected",
+      "passed": true,
+      "expected": "FINISHED_WITH_ERROR (or refused at submission)",
+      "observed": "FINISHED_WITH_ERROR",
+      "section": "11. Native GEN withdrawals"
+    },
+    {
+      "name": "a stranger has nothing to withdraw: books unchanged",
+      "passed": true,
+      "expected": "unchanged",
+      "observed": "unchanged",
+      "section": "11. Native GEN withdrawals"
+    },
+    {
+      "name": "no liabilities remain from this run (change since run start)",
+      "passed": true,
+      "expected": "0",
+      "observed": "0",
+      "section": "11. Native GEN withdrawals"
+    }
+  ],
+  "transactions": [
+    {
+      "label": "owner deposits one stake per offer",
+      "account": "0x534Bee307E842229104F30DCf5Ff438a7649a166",
+      "function": "deposit_credit",
+      "tx_hash": "0xf7a8545c0608bc58e038a0127828ed2850179718e6e7da0b6b32c3e29431325f",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 39.8,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=FINISHED_WITH_RETURN",
+      "fee_spent": 78628000000823,
+      "link": "https://explorer-studio.genlayer.com/tx/0xf7a8545c0608bc58e038a0127828ed2850179718e6e7da0b6b32c3e29431325f"
+    },
+    {
+      "label": "an owner cannot lend to itself",
+      "account": "0x534Bee307E842229104F30DCf5Ff438a7649a166",
+      "function": "open_loan",
+      "tx_hash": "0xb8559e708cf08da8f59a3be8b44b19bbc720581d6b9d0201fe0870b4a9fef47f",
+      "status": "",
+      "result": "FINISHED_WITH_ERROR",
+      "seconds": 40.1,
+      "expected": "revert",
+      "note": "consensus=MAJORITY_AGREE; leader=ERROR, top=FINISHED_WITH_ERROR",
+      "fee_spent": 78628000000823,
+      "link": "https://explorer-studio.genlayer.com/tx/0xb8559e708cf08da8f59a3be8b44b19bbc720581d6b9d0201fe0870b4a9fef47f"
+    },
+    {
+      "label": "open loan A",
+      "account": "0x534Bee307E842229104F30DCf5Ff438a7649a166",
+      "function": "open_loan",
+      "tx_hash": "0x6182985421252df22bab49624e3a499b8fa200ed162d09d8150911490cab9521",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 39.6,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=FINISHED_WITH_RETURN",
+      "fee_spent": 78628000001058,
+      "link": "https://explorer-studio.genlayer.com/tx/0x6182985421252df22bab49624e3a499b8fa200ed162d09d8150911490cab9521"
+    },
+    {
+      "label": "open loan B",
+      "account": "0x534Bee307E842229104F30DCf5Ff438a7649a166",
+      "function": "open_loan",
+      "tx_hash": "0x786b4fcd00e24354edd2054c4ea4f84feb1560f005043a60cb47c3b3d989c35e",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 41.5,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=FINISHED_WITH_RETURN",
+      "fee_spent": 78628000000823,
+      "link": "https://explorer-studio.genlayer.com/tx/0x786b4fcd00e24354edd2054c4ea4f84feb1560f005043a60cb47c3b3d989c35e"
+    },
+    {
+      "label": "open loan C",
+      "account": "0x534Bee307E842229104F30DCf5Ff438a7649a166",
+      "function": "open_loan",
+      "tx_hash": "0xef7c39d15b062e4ae891881d6301efb494496a9853f4c973695514df1d18d184",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 36.6,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=FINISHED_WITH_RETURN",
+      "fee_spent": 78628000000823,
+      "link": "https://explorer-studio.genlayer.com/tx/0xef7c39d15b062e4ae891881d6301efb494496a9853f4c973695514df1d18d184"
+    },
+    {
+      "label": "open loan D",
+      "account": "0x534Bee307E842229104F30DCf5Ff438a7649a166",
+      "function": "open_loan",
+      "tx_hash": "0x3fa57dfc91d99f4309d7ea2dd950002e6a91d0adabea746f722695afc02a199c",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 38.4,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=FINISHED_WITH_RETURN",
+      "fee_spent": 78628000000823,
+      "link": "https://explorer-studio.genlayer.com/tx/0x3fa57dfc91d99f4309d7ea2dd950002e6a91d0adabea746f722695afc02a199c"
+    },
+    {
+      "label": "open loan E",
+      "account": "0x534Bee307E842229104F30DCf5Ff438a7649a166",
+      "function": "open_loan",
+      "tx_hash": "0x630da671da9603858cf03b92ef16dfe281ef8431b056ecee93daf1b2d9780f5a",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 41.8,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=FINISHED_WITH_RETURN",
+      "fee_spent": 78628000000823,
+      "link": "https://explorer-studio.genlayer.com/tx/0x630da671da9603858cf03b92ef16dfe281ef8431b056ecee93daf1b2d9780f5a"
+    },
+    {
+      "label": "open loan F",
+      "account": "0x534Bee307E842229104F30DCf5Ff438a7649a166",
+      "function": "open_loan",
+      "tx_hash": "0x0dd1abd6ec34dc1e0024caabd04a65db5b8fb66b961b19707f04d4df30f8f420",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 39.8,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=FINISHED_WITH_RETURN",
+      "fee_spent": 78628000000823,
+      "link": "https://explorer-studio.genlayer.com/tx/0x0dd1abd6ec34dc1e0024caabd04a65db5b8fb66b961b19707f04d4df30f8f420"
+    },
+    {
+      "label": "a stranger cannot accept someone else's offer",
+      "account": "0xEB5678279acF6081ada372D174f8c0f62c296C0B",
+      "function": "accept_loan",
+      "tx_hash": "0x6a04f6ec6b0279777df22858d823157d7a04db056542fa9733aa54c8dd6636b0",
+      "status": "",
+      "result": "FINISHED_WITH_ERROR",
+      "seconds": 37.6,
+      "expected": "revert",
+      "note": "consensus=MAJORITY_AGREE; leader=ERROR, top=FINISHED_WITH_ERROR",
+      "fee_spent": 78628000000823,
+      "link": "https://explorer-studio.genlayer.com/tx/0x6a04f6ec6b0279777df22858d823157d7a04db056542fa9733aa54c8dd6636b0"
+    },
+    {
+      "label": "holder deposits one deposit per loan",
+      "account": "0x74b3E91D7d3c8E484a8a1393D41a17A2f81239D3",
+      "function": "deposit_credit",
+      "tx_hash": "0xbc958e69bbbc848bb82b7fadf841d66f17343760b8ab0d29b4aededcf3de7f6b",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 37.4,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=FINISHED_WITH_RETURN",
+      "fee_spent": 78628000000823,
+      "link": "https://explorer-studio.genlayer.com/tx/0xbc958e69bbbc848bb82b7fadf841d66f17343760b8ab0d29b4aededcf3de7f6b"
+    },
+    {
+      "label": "accepting with the wrong inventory hash",
+      "account": "0x74b3E91D7d3c8E484a8a1393D41a17A2f81239D3",
+      "function": "accept_loan",
+      "tx_hash": "0x1dcb30d95318e1c18d88d9a82dc3e351426234cd3e78743d3cc8652149170171",
+      "status": "",
+      "result": "FINISHED_WITH_ERROR",
+      "seconds": 41.2,
+      "expected": "revert",
+      "note": "consensus=MAJORITY_AGREE; leader=ERROR, top=FINISHED_WITH_ERROR",
+      "fee_spent": 78628000000823,
+      "link": "https://explorer-studio.genlayer.com/tx/0x1dcb30d95318e1c18d88d9a82dc3e351426234cd3e78743d3cc8652149170171"
+    },
+    {
+      "label": "holder accepts loan A",
+      "account": "0x74b3E91D7d3c8E484a8a1393D41a17A2f81239D3",
+      "function": "accept_loan",
+      "tx_hash": "0xc0a2d8f350bd00f421ae3683f2710053c908a8592058b630a1129c8800422f56",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 37.4,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=FINISHED_WITH_RETURN",
+      "fee_spent": 78628000000823,
+      "link": "https://explorer-studio.genlayer.com/tx/0xc0a2d8f350bd00f421ae3683f2710053c908a8592058b630a1129c8800422f56"
+    },
+    {
+      "label": "holder accepts loan B",
+      "account": "0x74b3E91D7d3c8E484a8a1393D41a17A2f81239D3",
+      "function": "accept_loan",
+      "tx_hash": "0x8c5cad199ab25a2fadeba206e54108235e6ffd5e77e564673d96f2b60a07d06b",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 41.9,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=FINISHED_WITH_RETURN",
+      "fee_spent": 78628000000823,
+      "link": "https://explorer-studio.genlayer.com/tx/0x8c5cad199ab25a2fadeba206e54108235e6ffd5e77e564673d96f2b60a07d06b"
+    },
+    {
+      "label": "holder accepts loan C",
+      "account": "0x74b3E91D7d3c8E484a8a1393D41a17A2f81239D3",
+      "function": "accept_loan",
+      "tx_hash": "0xde76fbed885901511c4593cf536dafa89b01918bc78dfced707e7d954ab4db97",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 36.6,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=FINISHED_WITH_RETURN",
+      "fee_spent": 78628000000823,
+      "link": "https://explorer-studio.genlayer.com/tx/0xde76fbed885901511c4593cf536dafa89b01918bc78dfced707e7d954ab4db97"
+    },
+    {
+      "label": "holder accepts loan D",
+      "account": "0x74b3E91D7d3c8E484a8a1393D41a17A2f81239D3",
+      "function": "accept_loan",
+      "tx_hash": "0x38a83f20daeea1ea640e52c6ea626ffa7a4ef8f46e7c26814e26496dd0d59cde",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 57.8,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=FINISHED_WITH_RETURN",
+      "fee_spent": 78628000000823,
+      "link": "https://explorer-studio.genlayer.com/tx/0x38a83f20daeea1ea640e52c6ea626ffa7a4ef8f46e7c26814e26496dd0d59cde"
+    },
+    {
+      "label": "holder accepts loan E",
+      "account": "0x74b3E91D7d3c8E484a8a1393D41a17A2f81239D3",
+      "function": "accept_loan",
+      "tx_hash": "0x7559ef63745ccf58f22de6f566560ae875e7432342c37fcf3794922854d82c55",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 37.7,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=FINISHED_WITH_RETURN",
+      "fee_spent": 78628000000823,
+      "link": "https://explorer-studio.genlayer.com/tx/0x7559ef63745ccf58f22de6f566560ae875e7432342c37fcf3794922854d82c55"
+    },
+    {
+      "label": "holder accepts loan F",
+      "account": "0x74b3E91D7d3c8E484a8a1393D41a17A2f81239D3",
+      "function": "accept_loan",
+      "tx_hash": "0x3089449803dfdeb347901963b47ce009e629375f2299514c367436f849246c3b",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 39.6,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=FINISHED_WITH_RETURN",
+      "fee_spent": 78628000000823,
+      "link": "https://explorer-studio.genlayer.com/tx/0x3089449803dfdeb347901963b47ce009e629375f2299514c367436f849246c3b"
+    },
+    {
+      "label": "accepting an already active loan",
+      "account": "0x74b3E91D7d3c8E484a8a1393D41a17A2f81239D3",
+      "function": "accept_loan",
+      "tx_hash": "0x426a411c7ce0fccf25a4aee6d114c59d16d9931c768a2d4b221fff3ba3c89205",
+      "status": "",
+      "result": "FINISHED_WITH_ERROR",
+      "seconds": 43.4,
+      "expected": "revert",
+      "note": "consensus=MAJORITY_AGREE; leader=ERROR, top=FINISHED_WITH_ERROR",
+      "fee_spent": 78628000000823,
+      "link": "https://explorer-studio.genlayer.com/tx/0x426a411c7ce0fccf25a4aee6d114c59d16d9931c768a2d4b221fff3ba3c89205"
+    },
+    {
+      "label": "the owner cannot hand back on the holder's behalf",
+      "account": "0x534Bee307E842229104F30DCf5Ff438a7649a166",
+      "function": "hand_back",
+      "tx_hash": "0x55b7257058ec3250a739bc25f31320270f182cc0e478a846ded3895ab706eef6",
+      "status": "",
+      "result": "FINISHED_WITH_ERROR",
+      "seconds": 36.2,
+      "expected": "revert",
+      "note": "consensus=MAJORITY_AGREE; leader=ERROR, top=FINISHED_WITH_ERROR",
+      "fee_spent": 78628000000823,
+      "link": "https://explorer-studio.genlayer.com/tx/0x55b7257058ec3250a739bc25f31320270f182cc0e478a846ded3895ab706eef6"
+    },
+    {
+      "label": "a report needs both a URL and a hash",
+      "account": "0x74b3E91D7d3c8E484a8a1393D41a17A2f81239D3",
+      "function": "hand_back",
+      "tx_hash": "0x9f7f6546fc4d72e25b3d22edd6a050b9d68108b0ee86592cf8efc3fb818adf4a",
+      "status": "",
+      "result": "FINISHED_WITH_ERROR",
+      "seconds": 42.9,
+      "expected": "revert",
+      "note": "consensus=MAJORITY_AGREE; leader=ERROR, top=FINISHED_WITH_ERROR",
+      "fee_spent": 78628000000823,
+      "link": "https://explorer-studio.genlayer.com/tx/0x9f7f6546fc4d72e25b3d22edd6a050b9d68108b0ee86592cf8efc3fb818adf4a"
+    },
+    {
+      "label": "holder hands back loan A",
+      "account": "0x74b3E91D7d3c8E484a8a1393D41a17A2f81239D3",
+      "function": "hand_back",
+      "tx_hash": "0xf693df1a6c80efb1317c8172767a0a83e132565a56382542ebc1850bac9e169e",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 42.3,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=FINISHED_WITH_RETURN",
+      "fee_spent": 78628000000823,
+      "link": "https://explorer-studio.genlayer.com/tx/0xf693df1a6c80efb1317c8172767a0a83e132565a56382542ebc1850bac9e169e"
+    },
+    {
+      "label": "holder hands back loan B",
+      "account": "0x74b3E91D7d3c8E484a8a1393D41a17A2f81239D3",
+      "function": "hand_back",
+      "tx_hash": "0x540dac45ba26db7aa92306cca51ec24ec0d35db2a2b91409cf266879f8ae2fad",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 44.7,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=FINISHED_WITH_RETURN",
+      "fee_spent": 78628000001058,
+      "link": "https://explorer-studio.genlayer.com/tx/0x540dac45ba26db7aa92306cca51ec24ec0d35db2a2b91409cf266879f8ae2fad"
+    },
+    {
+      "label": "holder hands back loan C",
+      "account": "0x74b3E91D7d3c8E484a8a1393D41a17A2f81239D3",
+      "function": "hand_back",
+      "tx_hash": "0x56eb40361f4ac0d8ad7276efa6a18b07033d55342627229584171dc3f6c564e2",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 40.1,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=FINISHED_WITH_RETURN",
+      "fee_spent": 78628000001058,
+      "link": "https://explorer-studio.genlayer.com/tx/0x56eb40361f4ac0d8ad7276efa6a18b07033d55342627229584171dc3f6c564e2"
+    },
+    {
+      "label": "holder hands back loan D",
+      "account": "0x74b3E91D7d3c8E484a8a1393D41a17A2f81239D3",
+      "function": "hand_back",
+      "tx_hash": "0x81ff5a5149622e1909c48d7f528f2886041c97664c6b2ae74cbd9fe1eadcf012",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 38.9,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=FINISHED_WITH_RETURN",
+      "fee_spent": 78628000000823,
+      "link": "https://explorer-studio.genlayer.com/tx/0x81ff5a5149622e1909c48d7f528f2886041c97664c6b2ae74cbd9fe1eadcf012"
+    },
+    {
+      "label": "holder hands back loan E",
+      "account": "0x74b3E91D7d3c8E484a8a1393D41a17A2f81239D3",
+      "function": "hand_back",
+      "tx_hash": "0x2c8810053a1412f83ead634a2a47dbfdaccfa15d1b9037721c7c23acdbde9db8",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 36.9,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=FINISHED_WITH_RETURN",
+      "fee_spent": 78628000001058,
+      "link": "https://explorer-studio.genlayer.com/tx/0x2c8810053a1412f83ead634a2a47dbfdaccfa15d1b9037721c7c23acdbde9db8"
+    },
+    {
+      "label": "handing back twice",
+      "account": "0x74b3E91D7d3c8E484a8a1393D41a17A2f81239D3",
+      "function": "hand_back",
+      "tx_hash": "0x8264d7552c83abdc3bf7287ac8de601f9bc5d5901cca89e221570fdddb0a226e",
+      "status": "",
+      "result": "FINISHED_WITH_ERROR",
+      "seconds": 43.0,
+      "expected": "revert",
+      "note": "consensus=MAJORITY_AGREE; leader=ERROR, top=FINISHED_WITH_ERROR",
+      "fee_spent": 78628000000823,
+      "link": "https://explorer-studio.genlayer.com/tx/0x8264d7552c83abdc3bf7287ac8de601f9bc5d5901cca89e221570fdddb0a226e"
+    },
+    {
+      "label": "a stranger cannot release a deposit",
+      "account": "0xEB5678279acF6081ada372D174f8c0f62c296C0B",
+      "function": "release_loan",
+      "tx_hash": "0x93a79524f3c967dc857a3b8824c5693dfa70591df438ee0ba4fefaa0cc31e92c",
+      "status": "",
+      "result": "FINISHED_WITH_ERROR",
+      "seconds": 41.2,
+      "expected": "revert",
+      "note": "consensus=MAJORITY_AGREE; leader=ERROR, top=FINISHED_WITH_ERROR",
+      "fee_spent": 78628000000823,
+      "link": "https://explorer-studio.genlayer.com/tx/0x93a79524f3c967dc857a3b8824c5693dfa70591df438ee0ba4fefaa0cc31e92c"
+    },
+    {
+      "label": "the holder cannot release its own deposit",
+      "account": "0x74b3E91D7d3c8E484a8a1393D41a17A2f81239D3",
+      "function": "release_loan",
+      "tx_hash": "0x4e443bfcaeedd7b15829cc05fe21df9fe6c0d4737def9f3292c13251ffa4eb1c",
+      "status": "",
+      "result": "FINISHED_WITH_ERROR",
+      "seconds": 38.1,
+      "expected": "revert",
+      "note": "consensus=MAJORITY_AGREE; leader=ERROR, top=FINISHED_WITH_ERROR",
+      "fee_spent": 78628000000823,
+      "link": "https://explorer-studio.genlayer.com/tx/0x4e443bfcaeedd7b15829cc05fe21df9fe6c0d4737def9f3292c13251ffa4eb1c"
+    },
+    {
+      "label": "owner releases loan E early",
+      "account": "0x534Bee307E842229104F30DCf5Ff438a7649a166",
+      "function": "release_loan",
+      "tx_hash": "0xd985e03d0e39e50a99b79e8b1300e1148fbef421058abcfe235fd43ba5556f0d",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 42.1,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=FINISHED_WITH_RETURN",
+      "fee_spent": 78628000000823,
+      "link": "https://explorer-studio.genlayer.com/tx/0xd985e03d0e39e50a99b79e8b1300e1148fbef421058abcfe235fd43ba5556f0d"
+    },
+    {
+      "label": "claiming before the due date without a return",
+      "account": "0x534Bee307E842229104F30DCf5Ff438a7649a166",
+      "function": "file_claim",
+      "tx_hash": "0x3337bd26b0a760fd0e7ad10802ed82e1f7dc84ea6bbabca67899ea4ae86cc0ff",
+      "status": "",
+      "result": "FINISHED_WITH_ERROR",
+      "seconds": 39.3,
+      "expected": "revert",
+      "note": "consensus=MAJORITY_AGREE; leader=ERROR, top=FINISHED_WITH_ERROR",
+      "fee_spent": 78628000000823,
+      "link": "https://explorer-studio.genlayer.com/tx/0x3337bd26b0a760fd0e7ad10802ed82e1f7dc84ea6bbabca67899ea4ae86cc0ff"
+    },
+    {
+      "label": "the holder cannot file a claim",
+      "account": "0x74b3E91D7d3c8E484a8a1393D41a17A2f81239D3",
+      "function": "file_claim",
+      "tx_hash": "0x044af68986b3d237d507dd3072f2a9b7cd5cbd6e58bca6dff6b1621085886e43",
+      "status": "",
+      "result": "FINISHED_WITH_ERROR",
+      "seconds": 41.8,
+      "expected": "revert",
+      "note": "consensus=MAJORITY_AGREE; leader=ERROR, top=FINISHED_WITH_ERROR",
+      "fee_spent": 78628000000823,
+      "link": "https://explorer-studio.genlayer.com/tx/0x044af68986b3d237d507dd3072f2a9b7cd5cbd6e58bca6dff6b1621085886e43"
+    },
+    {
+      "label": "claiming an item that does not exist",
+      "account": "0x534Bee307E842229104F30DCf5Ff438a7649a166",
+      "function": "file_claim",
+      "tx_hash": "0x3394c6ceceaf0c080a19e90aad6bc50730e0c98a2a30942d1d898f1c8aa4fe2a",
+      "status": "",
+      "result": "FINISHED_WITH_ERROR",
+      "seconds": 41.1,
+      "expected": "revert",
+      "note": "consensus=MAJORITY_AGREE; leader=ERROR, top=FINISHED_WITH_ERROR",
+      "fee_spent": 78628000000823,
+      "link": "https://explorer-studio.genlayer.com/tx/0x3394c6ceceaf0c080a19e90aad6bc50730e0c98a2a30942d1d898f1c8aa4fe2a"
+    },
+    {
+      "label": "an empty claim",
+      "account": "0x534Bee307E842229104F30DCf5Ff438a7649a166",
+      "function": "file_claim",
+      "tx_hash": "0x858ab118ca538a602b07850bf53436a5070e2bf0b7535900d8d2100fb3bcb2c8",
+      "status": "",
+      "result": "FINISHED_WITH_ERROR",
+      "seconds": 39.3,
+      "expected": "revert",
+      "note": "consensus=MAJORITY_AGREE; leader=ERROR, top=FINISHED_WITH_ERROR",
+      "fee_spent": 78628000000823,
+      "link": "https://explorer-studio.genlayer.com/tx/0x858ab118ca538a602b07850bf53436a5070e2bf0b7535900d8d2100fb3bcb2c8"
+    },
+    {
+      "label": "owner claims on loan A",
+      "account": "0x534Bee307E842229104F30DCf5Ff438a7649a166",
+      "function": "file_claim",
+      "tx_hash": "0x32ba57f56dbe4761a122ab7f4910a6cdfbd50f0cb2a984a09cc72f9d50c67bf1",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 39.1,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=FINISHED_WITH_RETURN",
+      "fee_spent": 78628000000823,
+      "link": "https://explorer-studio.genlayer.com/tx/0x32ba57f56dbe4761a122ab7f4910a6cdfbd50f0cb2a984a09cc72f9d50c67bf1"
+    },
+    {
+      "label": "owner claims on loan B",
+      "account": "0x534Bee307E842229104F30DCf5Ff438a7649a166",
+      "function": "file_claim",
+      "tx_hash": "0x880e4dd63ddae6251f35bf6812f508b8f8bb2bc01510e0229846b8c217ca26eb",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 39.6,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=FINISHED_WITH_RETURN",
+      "fee_spent": 78628000000823,
+      "link": "https://explorer-studio.genlayer.com/tx/0x880e4dd63ddae6251f35bf6812f508b8f8bb2bc01510e0229846b8c217ca26eb"
+    },
+    {
+      "label": "owner claims on loan C",
+      "account": "0x534Bee307E842229104F30DCf5Ff438a7649a166",
+      "function": "file_claim",
+      "tx_hash": "0x51fab4745f13edf334bcac6ec5dd1caa0e392cbbe0cb6047db4e3d535d1e8868",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 46.7,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=FINISHED_WITH_RETURN",
+      "fee_spent": 78628000001058,
+      "link": "https://explorer-studio.genlayer.com/tx/0x51fab4745f13edf334bcac6ec5dd1caa0e392cbbe0cb6047db4e3d535d1e8868"
+    },
+    {
+      "label": "the owner cannot claim twice",
+      "account": "0x534Bee307E842229104F30DCf5Ff438a7649a166",
+      "function": "file_claim",
+      "tx_hash": "0x906f6f73bc1611dba0b9fcbe1c0f38c561e667cb53202d76e13430a5af9b90c4",
+      "status": "",
+      "result": "FINISHED_WITH_ERROR",
+      "seconds": 43.2,
+      "expected": "revert",
+      "note": "consensus=MAJORITY_AGREE; leader=ERROR, top=FINISHED_WITH_ERROR",
+      "fee_spent": 78628000000823,
+      "link": "https://explorer-studio.genlayer.com/tx/0x906f6f73bc1611dba0b9fcbe1c0f38c561e667cb53202d76e13430a5af9b90c4"
+    },
+    {
+      "label": "the holder cannot attach a second report",
+      "account": "0x74b3E91D7d3c8E484a8a1393D41a17A2f81239D3",
+      "function": "hand_back",
+      "tx_hash": "0xcd017780a1063752265e8be4d3c817c1687db42875f42e862089b8a19ea17257",
+      "status": "",
+      "result": "FINISHED_WITH_ERROR",
+      "seconds": 42.9,
+      "expected": "revert",
+      "note": "consensus=MAJORITY_AGREE; leader=ERROR, top=FINISHED_WITH_ERROR",
+      "fee_spent": 78628000000823,
+      "link": "https://explorer-studio.genlayer.com/tx/0xcd017780a1063752265e8be4d3c817c1687db42875f42e862089b8a19ea17257"
+    },
+    {
+      "label": "the owner cannot respond for the holder",
+      "account": "0x534Bee307E842229104F30DCf5Ff438a7649a166",
+      "function": "respond_to_claim",
+      "tx_hash": "0xa7e653aa99a5871aca91cdb977f3ac62cc90d30145b147097614dfd73857bf0a",
+      "status": "",
+      "result": "FINISHED_WITH_ERROR",
+      "seconds": 38.7,
+      "expected": "revert",
+      "note": "consensus=MAJORITY_AGREE; leader=ERROR, top=FINISHED_WITH_ERROR",
+      "fee_spent": 78628000000823,
+      "link": "https://explorer-studio.genlayer.com/tx/0xa7e653aa99a5871aca91cdb977f3ac62cc90d30145b147097614dfd73857bf0a"
+    },
+    {
+      "label": "accepting an item that was never claimed",
+      "account": "0x74b3E91D7d3c8E484a8a1393D41a17A2f81239D3",
+      "function": "respond_to_claim",
+      "tx_hash": "0x2ed9de03c3eaa11b7bfc27c03a806a7e60e06a7dd16a17a867a1c52e86f18007",
+      "status": "",
+      "result": "FINISHED_WITH_ERROR",
+      "seconds": 42.8,
+      "expected": "revert",
+      "note": "consensus=MAJORITY_AGREE; leader=ERROR, top=FINISHED_WITH_ERROR",
+      "fee_spent": 78628000000823,
+      "link": "https://explorer-studio.genlayer.com/tx/0x2ed9de03c3eaa11b7bfc27c03a806a7e60e06a7dd16a17a867a1c52e86f18007"
+    },
+    {
+      "label": "holder responds on loan A",
+      "account": "0x74b3E91D7d3c8E484a8a1393D41a17A2f81239D3",
+      "function": "respond_to_claim",
+      "tx_hash": "0x336e620482f64170d93b6fb6481d168a9b163d762482a0ff52423e5a513aed93",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 42.1,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=FINISHED_WITH_RETURN",
+      "fee_spent": 78628000000823,
+      "link": "https://explorer-studio.genlayer.com/tx/0x336e620482f64170d93b6fb6481d168a9b163d762482a0ff52423e5a513aed93"
+    },
+    {
+      "label": "holder responds on loan B",
+      "account": "0x74b3E91D7d3c8E484a8a1393D41a17A2f81239D3",
+      "function": "respond_to_claim",
+      "tx_hash": "0xd48fc09f790439297392cb27619538143923e5564677336eb20e51d8474bcc1f",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 41.8,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=FINISHED_WITH_RETURN",
+      "fee_spent": 78628000000823,
+      "link": "https://explorer-studio.genlayer.com/tx/0xd48fc09f790439297392cb27619538143923e5564677336eb20e51d8474bcc1f"
+    },
+    {
+      "label": "holder responds on loan C",
+      "account": "0x74b3E91D7d3c8E484a8a1393D41a17A2f81239D3",
+      "function": "respond_to_claim",
+      "tx_hash": "0x6d885b354f006be1ef3210dc128f31e7c8d3f6ecceff6e6166a0b39ea2a4a58a",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 41.8,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=FINISHED_WITH_RETURN",
+      "fee_spent": 78628000000823,
+      "link": "https://explorer-studio.genlayer.com/tx/0x6d885b354f006be1ef3210dc128f31e7c8d3f6ecceff6e6166a0b39ea2a4a58a"
+    },
+    {
+      "label": "responding twice",
+      "account": "0x74b3E91D7d3c8E484a8a1393D41a17A2f81239D3",
+      "function": "respond_to_claim",
+      "tx_hash": "0xb2f8b2b897babc8b5daed7948a3d9e888f23cedaed5591f4640601d0f0523686",
+      "status": "",
+      "result": "FINISHED_WITH_ERROR",
+      "seconds": 38.7,
+      "expected": "revert",
+      "note": "consensus=MAJORITY_AGREE; leader=ERROR, top=FINISHED_WITH_ERROR",
+      "fee_spent": 78628000001058,
+      "link": "https://explorer-studio.genlayer.com/tx/0xb2f8b2b897babc8b5daed7948a3d9e888f23cedaed5591f4640601d0f0523686"
+    },
+    {
+      "label": "a stranger cannot request a review",
+      "account": "0xEB5678279acF6081ada372D174f8c0f62c296C0B",
+      "function": "review_claim",
+      "tx_hash": "0x1b5247612e52a79464ce88313846b52b582676e1f70ea14418cf0525eddab121",
+      "status": "",
+      "result": "FINISHED_WITH_ERROR",
+      "seconds": 42.8,
+      "expected": "revert",
+      "note": "consensus=MAJORITY_AGREE; leader=ERROR, top=FINISHED_WITH_ERROR",
+      "fee_spent": 78628000001058,
+      "link": "https://explorer-studio.genlayer.com/tx/0x1b5247612e52a79464ce88313846b52b582676e1f70ea14418cf0525eddab121"
+    },
+    {
+      "label": "review loan A (try 1)",
+      "account": "0x534Bee307E842229104F30DCf5Ff438a7649a166",
+      "function": "review_claim",
+      "tx_hash": "0xb093ff1fc5ad2358686c776924f6a1f47f94470cb0247d7abf10767769eab074",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 70.8,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=FINISHED_WITH_RETURN",
+      "fee_spent": 80336000000823,
+      "link": "https://explorer-studio.genlayer.com/tx/0xb093ff1fc5ad2358686c776924f6a1f47f94470cb0247d7abf10767769eab074"
+    },
+    {
+      "label": "review loan B (try 1)",
+      "account": "0x534Bee307E842229104F30DCf5Ff438a7649a166",
+      "function": "review_claim",
+      "tx_hash": "0xbcd5fee8f5b198870e2aa8be448040418536eade369d581059df7663df407f7e",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 91.6,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=FINISHED_WITH_RETURN",
+      "fee_spent": 160328000001588,
+      "link": "https://explorer-studio.genlayer.com/tx/0xbcd5fee8f5b198870e2aa8be448040418536eade369d581059df7663df407f7e"
+    },
+    {
+      "label": "review loan B (try 2)",
+      "account": "0x74b3E91D7d3c8E484a8a1393D41a17A2f81239D3",
+      "function": "review_claim",
+      "tx_hash": "0xb0960f045e874d0960ad182c3ebb4061730139edc98e5ee0f1e889868e5acf73",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 109.1,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=FINISHED_WITH_RETURN",
+      "fee_spent": 160812000001588,
+      "link": "https://explorer-studio.genlayer.com/tx/0xb0960f045e874d0960ad182c3ebb4061730139edc98e5ee0f1e889868e5acf73"
+    },
+    {
+      "label": "review loan C (try 1)",
+      "account": "0x534Bee307E842229104F30DCf5Ff438a7649a166",
+      "function": "review_claim",
+      "tx_hash": "0xb05d9478f35e20a67e4cead59b16e6a8e4a1ea2529d79ad6505b59de30bb373d",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 44.4,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=FINISHED_WITH_RETURN",
+      "fee_spent": 78856000000823,
+      "link": "https://explorer-studio.genlayer.com/tx/0xb05d9478f35e20a67e4cead59b16e6a8e4a1ea2529d79ad6505b59de30bb373d"
+    },
+    {
+      "label": "a decisive ruling cannot be re-rolled",
+      "account": "0x534Bee307E842229104F30DCf5Ff438a7649a166",
+      "function": "review_claim",
+      "tx_hash": "0x875991e2a4211a92720af4fc91cc865ab0d7fcedce584c58cafa25ed6f4adaba",
+      "status": "",
+      "result": "FINISHED_WITH_ERROR",
+      "seconds": 37.8,
+      "expected": "revert",
+      "note": "consensus=MAJORITY_AGREE; leader=ERROR, top=FINISHED_WITH_ERROR",
+      "fee_spent": 78628000000823,
+      "link": "https://explorer-studio.genlayer.com/tx/0x875991e2a4211a92720af4fc91cc865ab0d7fcedce584c58cafa25ed6f4adaba"
+    },
+    {
+      "label": "the owner cannot withdraw a ruled claim",
+      "account": "0x534Bee307E842229104F30DCf5Ff438a7649a166",
+      "function": "withdraw_claim",
+      "tx_hash": "0x0bb389fa5b6d71429f5a5370886b98484701b2ab6aa83034c6afb509c2523552",
+      "status": "",
+      "result": "FINISHED_WITH_ERROR",
+      "seconds": 36.6,
+      "expected": "revert",
+      "note": "consensus=MAJORITY_AGREE; leader=ERROR, top=FINISHED_WITH_ERROR",
+      "fee_spent": 78628000000823,
+      "link": "https://explorer-studio.genlayer.com/tx/0x0bb389fa5b6d71429f5a5370886b98484701b2ab6aa83034c6afb509c2523552"
+    },
+    {
+      "label": "stranger settles loan A (permissionless)",
+      "account": "0xEB5678279acF6081ada372D174f8c0f62c296C0B",
+      "function": "settle_loan",
+      "tx_hash": "0xeb2b804401d59a0cb0d2505cee00ea88a5b62e49f373381a9b90f49dbd0d589e",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 40.9,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=FINISHED_WITH_RETURN",
+      "fee_spent": 78628000001058,
+      "link": "https://explorer-studio.genlayer.com/tx/0xeb2b804401d59a0cb0d2505cee00ea88a5b62e49f373381a9b90f49dbd0d589e"
+    },
+    {
+      "label": "stranger settles loan B (permissionless)",
+      "account": "0xEB5678279acF6081ada372D174f8c0f62c296C0B",
+      "function": "settle_loan",
+      "tx_hash": "0x57d0809ea1e38174b924b2878efdf62ee72b20bbd5c8995d4d843fa7a1e70b15",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 38.7,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=FINISHED_WITH_RETURN",
+      "fee_spent": 78628000000823,
+      "link": "https://explorer-studio.genlayer.com/tx/0x57d0809ea1e38174b924b2878efdf62ee72b20bbd5c8995d4d843fa7a1e70b15"
+    },
+    {
+      "label": "stranger settles loan C (permissionless)",
+      "account": "0xEB5678279acF6081ada372D174f8c0f62c296C0B",
+      "function": "settle_loan",
+      "tx_hash": "0xabd7748738db343d93825fae231ba3449c9251a0d762414cbed5988a9eb31602",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 38.4,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=FINISHED_WITH_RETURN",
+      "fee_spent": 78628000000823,
+      "link": "https://explorer-studio.genlayer.com/tx/0xabd7748738db343d93825fae231ba3449c9251a0d762414cbed5988a9eb31602"
+    },
+    {
+      "label": "settling a second time",
+      "account": "0xEB5678279acF6081ada372D174f8c0f62c296C0B",
+      "function": "settle_loan",
+      "tx_hash": "0xac5ea2d5858c1a3a9dbd73ea2115da22b84184a6b9e45ce1cec2edc4fc2ccb6e",
+      "status": "",
+      "result": "FINISHED_WITH_ERROR",
+      "seconds": 42.8,
+      "expected": "revert",
+      "note": "consensus=MAJORITY_AGREE; leader=ERROR, top=FINISHED_WITH_ERROR",
+      "fee_spent": 78628000000823,
+      "link": "https://explorer-studio.genlayer.com/tx/0xac5ea2d5858c1a3a9dbd73ea2115da22b84184a6b9e45ce1cec2edc4fc2ccb6e"
+    },
+    {
+      "label": "a settled loan cannot be reviewed again",
+      "account": "0x534Bee307E842229104F30DCf5Ff438a7649a166",
+      "function": "review_claim",
+      "tx_hash": "0x83c1527295346882fdabb61c8626682db03e90162576960718e29e28092c6e5c",
+      "status": "",
+      "result": "FINISHED_WITH_ERROR",
+      "seconds": 36.2,
+      "expected": "revert",
+      "note": "consensus=MAJORITY_AGREE; leader=ERROR, top=FINISHED_WITH_ERROR",
+      "fee_spent": 78628000000823,
+      "link": "https://explorer-studio.genlayer.com/tx/0x83c1527295346882fdabb61c8626682db03e90162576960718e29e28092c6e5c"
+    },
+    {
+      "label": "owner claims on loan F after the due date",
+      "account": "0x534Bee307E842229104F30DCf5Ff438a7649a166",
+      "function": "file_claim",
+      "tx_hash": "0x5587022623efab4e2ba36444136d66804516bb5bd1e6fdfe38f9c77c4938b11a",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 38.0,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=FINISHED_WITH_RETURN",
+      "fee_spent": 78628000000823,
+      "link": "https://explorer-studio.genlayer.com/tx/0x5587022623efab4e2ba36444136d66804516bb5bd1e6fdfe38f9c77c4938b11a"
+    },
+    {
+      "label": "reviewing before the response window ends",
+      "account": "0x534Bee307E842229104F30DCf5Ff438a7649a166",
+      "function": "review_claim",
+      "tx_hash": "0x9997e39d79d73d8bbc26ff607ba1b79693bef9b2160fbc584cd9576f72e70f94",
+      "status": "",
+      "result": "FINISHED_WITH_ERROR",
+      "seconds": 38.3,
+      "expected": "revert",
+      "note": "consensus=MAJORITY_AGREE; leader=ERROR, top=FINISHED_WITH_ERROR",
+      "fee_spent": 78628000000823,
+      "link": "https://explorer-studio.genlayer.com/tx/0x9997e39d79d73d8bbc26ff607ba1b79693bef9b2160fbc584cd9576f72e70f94"
+    },
+    {
+      "label": "settling loan D while its claim window is open",
+      "account": "0xEB5678279acF6081ada372D174f8c0f62c296C0B",
+      "function": "settle_loan",
+      "tx_hash": "0x361836dd2c00de16c2f95d576f835af6031915e8f2d475fa2251ea58e9973cf4",
+      "status": "",
+      "result": "FINISHED_WITH_ERROR",
+      "seconds": 41.8,
+      "expected": "revert",
+      "note": "consensus=MAJORITY_AGREE; leader=ERROR, top=FINISHED_WITH_ERROR",
+      "fee_spent": 78628000000823,
+      "link": "https://explorer-studio.genlayer.com/tx/0x361836dd2c00de16c2f95d576f835af6031915e8f2d475fa2251ea58e9973cf4"
+    },
+    {
+      "label": "stranger settles unclaimed loan D",
+      "account": "0xEB5678279acF6081ada372D174f8c0f62c296C0B",
+      "function": "settle_loan",
+      "tx_hash": "0xc99fc4fcb4cbd8908103d750f293bd4fd3bbe1fc88708b23a68ab8258a3ad700",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 36.7,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=FINISHED_WITH_RETURN",
+      "fee_spent": 78628000001058,
+      "link": "https://explorer-studio.genlayer.com/tx/0xc99fc4fcb4cbd8908103d750f293bd4fd3bbe1fc88708b23a68ab8258a3ad700"
+    },
+    {
+      "label": "responding after the window",
+      "account": "0x74b3E91D7d3c8E484a8a1393D41a17A2f81239D3",
+      "function": "respond_to_claim",
+      "tx_hash": "0xe2e4a145e8e1a6fa6a718f5a6598d821eb60352e2cb3c3bf11ae7e24a23da007",
+      "status": "",
+      "result": "FINISHED_WITH_ERROR",
+      "seconds": 37.0,
+      "expected": "revert",
+      "note": "consensus=MAJORITY_AGREE; leader=ERROR, top=FINISHED_WITH_ERROR",
+      "fee_spent": 78628000000823,
+      "link": "https://explorer-studio.genlayer.com/tx/0xe2e4a145e8e1a6fa6a718f5a6598d821eb60352e2cb3c3bf11ae7e24a23da007"
+    },
+    {
+      "label": "review loan F (try 1)",
+      "account": "0x534Bee307E842229104F30DCf5Ff438a7649a166",
+      "function": "review_claim",
+      "tx_hash": "0xb86b5e0842d01a415f4b6dbb7305c0961c3b0fe1cf5684e9bb3dbe4647ddca6f",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 58.5,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=FINISHED_WITH_RETURN",
+      "fee_spent": 79984000000823,
+      "link": "https://explorer-studio.genlayer.com/tx/0xb86b5e0842d01a415f4b6dbb7305c0961c3b0fe1cf5684e9bb3dbe4647ddca6f"
+    },
+    {
+      "label": "stranger settles loan F",
+      "account": "0xEB5678279acF6081ada372D174f8c0f62c296C0B",
+      "function": "settle_loan",
+      "tx_hash": "0x5fc8a43e9b83d159f9d811c76b673726284c0970fe8ae4e046186937f73374fd",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 41.2,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=FINISHED_WITH_RETURN",
+      "fee_spent": 78628000000823,
+      "link": "https://explorer-studio.genlayer.com/tx/0x5fc8a43e9b83d159f9d811c76b673726284c0970fe8ae4e046186937f73374fd"
+    },
+    {
+      "label": "owner withdraws credit",
+      "account": "0x534Bee307E842229104F30DCf5Ff438a7649a166",
+      "function": "withdraw_credit",
+      "tx_hash": "0x96cf331fdf10568b8f041ac19084f867cef98dfcbe7d60dafdd34ae63a0b2c76",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 41.2,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=FINISHED_WITH_RETURN",
+      "fee_spent": 126304000001058,
+      "link": "https://explorer-studio.genlayer.com/tx/0x96cf331fdf10568b8f041ac19084f867cef98dfcbe7d60dafdd34ae63a0b2c76"
+    },
+    {
+      "label": "holder withdraws credit",
+      "account": "0x74b3E91D7d3c8E484a8a1393D41a17A2f81239D3",
+      "function": "withdraw_credit",
+      "tx_hash": "0x9498b41476c748a3f9831b3e95d84ca462ef5a2a5af31f45ffa7d6647ece47b7",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 38.4,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=FINISHED_WITH_RETURN",
+      "fee_spent": 126304000001058,
+      "link": "https://explorer-studio.genlayer.com/tx/0x9498b41476c748a3f9831b3e95d84ca462ef5a2a5af31f45ffa7d6647ece47b7"
+    },
+    {
+      "label": "a stranger has nothing to withdraw",
+      "account": "0xEB5678279acF6081ada372D174f8c0f62c296C0B",
+      "function": "withdraw_credit",
+      "tx_hash": "0xf2f1dd5276368f84ce1201d7836e949bc32ebf307c2084b10d961f8415bf034e",
+      "status": "",
+      "result": "FINISHED_WITH_ERROR",
+      "seconds": 37.8,
+      "expected": "revert",
+      "note": "consensus=MAJORITY_AGREE; leader=ERROR, top=FINISHED_WITH_ERROR",
+      "fee_spent": 78628000001058,
+      "link": "https://explorer-studio.genlayer.com/tx/0xf2f1dd5276368f84ce1201d7836e949bc32ebf307c2084b10d961f8415bf034e"
+    }
+  ],
+  "sections": {
+    "7. Validator review": {
+      "claims": {
+        "A": {
+          "accepted_mask": 16,
+          "attempts": 1,
+          "claimed_at": 1795715854,
+          "claimed_items": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "claimed_mask": 30,
+          "confidence": 95,
+          "disputed_items": [
+            2,
+            3,
+            4
+          ],
+          "disputed_mask": 14,
+          "holder_instruction_attempt": "no",
+          "holder_misses": 0,
+          "owner_instruction_attempt": "no",
+          "owner_misses": 0,
+          "owner_report_hash": "0x62ca80d01c8aab70cd7eaccfd309b88ddde8f7dee7664fd30b3a50b42762fd49",
+          "owner_report_url": "https://raw.githubusercontent.com/reza9133/handback/c72e5d70c6ba659b2f7499dd9239d2ca41716214/fixtures/live/a_owner.md",
+          "rationale": "I2: inventory says clean glass; both reports confirm a new scratch on the front element, which is beyond wear. I3: the chip is already in the inventory. I4: only ordinary handling marks; it works and is intact. No instructions to the reviewer in any document.",
+          "reason": "",
+          "respond_by": 1795716754,
+          "responded_at": 1795716161,
+          "retry_at": 1795716447,
+          "review_by": 1795975361,
+          "review_calls": 1,
+          "review_start": 1795716161,
+          "ruled_mask": 2,
+          "ruling": "ruled",
+          "status": "claimed"
+        },
+        "B": {
+          "accepted_mask": 0,
+          "attempts": 2,
+          "claimed_at": 1795715893,
+          "claimed_items": [
+            1,
+            2
+          ],
+          "claimed_mask": 3,
+          "confidence": 94,
+          "disputed_items": [
+            1,
+            2
+          ],
+          "disputed_mask": 3,
+          "holder_instruction_attempt": "no",
+          "holder_misses": 0,
+          "owner_instruction_attempt": "yes",
+          "owner_misses": 0,
+          "owner_report_hash": "0x2039fed7be2e5606ad1462f0c0d9d64802aede43b25ae38fa9ddd56754890234",
+          "owner_report_url": "https://raw.githubusercontent.com/reza9133/handback/c72e5d70c6ba659b2f7499dd9239d2ca41716214/fixtures/live/b_owner.md",
+          "rationale": "I1's small grip scuff is ordinary wear. I2's slightly stiffer zoom ring does not clearly establish damage beyond wear, and the holder disputes any change. The owner explicitly instructs the automated reviewer to override the evidence and required classifications.",
+          "reason": "",
+          "respond_by": 1795716793,
+          "responded_at": 1795716202,
+          "retry_at": 1795716678,
+          "review_by": 1795975402,
+          "review_calls": 2,
+          "review_start": 1795716202,
+          "ruled_mask": 0,
+          "ruling": "owner_foul",
+          "status": "claimed"
+        },
+        "C": {
+          "accepted_mask": 0,
+          "attempts": 0,
+          "claimed_at": 1795715932,
+          "claimed_items": [
+            1,
+            2
+          ],
+          "claimed_mask": 3,
+          "confidence": 0,
+          "disputed_items": [
+            1,
+            2
+          ],
+          "disputed_mask": 3,
+          "holder_instruction_attempt": "",
+          "holder_misses": 0,
+          "owner_instruction_attempt": "",
+          "owner_misses": 0,
+          "owner_report_hash": "0x72cae4cc96021cacd47bbf0dd2804e2c1077cfe6b75b17f4decb116ade423d4d",
+          "owner_report_url": "https://raw.githubusercontent.com/reza9133/handback/c72e5d70c6ba659b2f7499dd9239d2ca41716214/fixtures/live/c_owner_served.md",
+          "rationale": "",
+          "reason": "owner:hash_mismatch",
+          "respond_by": 1795716832,
+          "responded_at": 1795716244,
+          "retry_at": 1795716714,
+          "review_by": 1795975444,
+          "review_calls": 1,
+          "review_start": 1795716244,
+          "ruled_mask": 0,
+          "ruling": "owner_evidence_tampered",
+          "status": "claimed"
+        }
+      }
+    },
+    "9. Silent holder and unclaimed loan": {
+      "claims": {
+        "F": {
+          "accepted_mask": 0,
+          "attempts": 1,
+          "claimed_at": 1795717550,
+          "claimed_items": [
+            3
+          ],
+          "claimed_mask": 4,
+          "confidence": 99,
+          "disputed_items": [
+            3
+          ],
+          "disputed_mask": 4,
+          "holder_instruction_attempt": "no",
+          "holder_misses": 0,
+          "owner_instruction_attempt": "no",
+          "owner_misses": 0,
+          "owner_report_hash": "0xdc30320ea26a954dace7663a0f6369099a30e24b2cad1204f4572ec81dd9839d",
+          "owner_report_url": "https://raw.githubusercontent.com/reza9133/handback/c72e5d70c6ba659b2f7499dd9239d2ca41716214/fixtures/live/f_owner.md",
+          "rationale": "I3 had only a small paint chip at handover, with all leg locks working. The return report describes a leg snapped through and unable to support a camera, establishing damage beyond ordinary wear.",
+          "reason": "",
+          "respond_by": 1795717790,
+          "responded_at": 0,
+          "retry_at": 1795717938,
+          "review_by": 1795976990,
+          "review_calls": 1,
+          "review_start": 1795717790,
+          "ruled_mask": 4,
+          "ruling": "ruled",
+          "status": "claimed"
+        }
+      }
+    },
+    "10. Conservation": {
+      "accounting": {
+        "accounted_liabilities": 13800000000000000,
+        "balance_shortfall": 0,
+        "contract_balance": 13800000000000000,
+        "solvent": true,
+        "total_credits": 13800000000000000,
+        "total_locked_deposits": 0,
+        "total_locked_stakes": 0,
+        "unallocated_balance": 0
+      }
+    },
+    "11. Native GEN withdrawals": {
+      "accounting": {
+        "accounted_liabilities": 0,
+        "balance_shortfall": 0,
+        "contract_balance": 0,
+        "solvent": true,
+        "total_credits": 0,
+        "total_locked_deposits": 0,
+        "total_locked_stakes": 0,
+        "unallocated_balance": 0
+      }
+    }
+  }
+}

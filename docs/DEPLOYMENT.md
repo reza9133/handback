@@ -64,7 +64,7 @@ Real LLM output is probabilistic: a `FAIL` on a semantic check (A, B, F rulings)
 | Field | Value |
 | --- | --- |
 | Version | 0.1.0 |
-| Address | _not deployed yet_ |
-| Deploy transaction | _not deployed yet_ |
+| Address | [`0xEB9cBe5C44D4d54E2127193cDF6e18E1212D074B`](https://explorer-studio.genlayer.com/address/0xEB9cBe5C44D4d54E2127193cDF6e18E1212D074B) |
+| Deploy transaction | Deployed via GenLayer Studio on Studionet (see explorer address history) |
 | Source SHA-256 | `0b3f399d0c17f1fc33d5f985a97cb15a028718e394315b51b1def873cd1824c2` |
-| Live report | _not run yet_ |
+| Live report | [`reports/live-e2e-20261126T183502Z.md`](../reports/live-e2e-20261126T183502Z.md) ([JSON](../reports/live-e2e-20261126T183502Z.json)) — 127/127 checks passed |
