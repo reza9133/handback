@@ -94,6 +94,14 @@ python scripts/live_e2e.py --address 0xYOUR_DEPLOYED_ADDRESS
 
 It runs six loans between one owner and one holder with real validators and a real LLM (mixed claim, steering attempt, tampered report, unclaimed loan, early release, silent holder), withdraws all credit as native GEN, and writes a Markdown and JSON report under `reports/`. See [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md) for the Codespaces steps and [docs/DESIGN.md](docs/DESIGN.md) for the reasoning behind each rule.
 
+## Frontend
+
+A multi-page web interface lives in [`frontend/`](frontend/): loans, a loan detail page with the actions each account can take, an offer builder, account and withdrawals, tools, full documentation, and a video plus an interactive demo. It talks to the Studionet deployment above and finds wallets with EIP-6963. See [`frontend/README.md`](frontend/README.md) to run it and [`frontend/NOTES.md`](frontend/NOTES.md) for what was and was not verified.
+
+```bash
+cd frontend && npm install && npm run dev
+```
+
 ## Deployment status
 
 Deployed on GenLayer **Studionet** at [`0xEB9cBe5C44D4d54E2127193cDF6e18E1212D074B`](https://explorer-studio.genlayer.com/address/0xEB9cBe5C44D4d54E2127193cDF6e18E1212D074B). See [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md) and the full live verification report ([`reports/live-e2e-20261126T183502Z.md`](reports/live-e2e-20261126T183502Z.md), 127/127 checks passed).
