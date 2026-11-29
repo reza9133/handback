@@ -1,0 +1,305 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ------------------------------------------------------------------ tokens
+   One light, classic theme. Channels are space separated so Tailwind can add alpha. */
+:root {
+  --paper: 248 245 238; /* warm ivory page */
+  --paper-2: 241 237 226;
+  --paper-3: 232 226 211;
+  --surface: 255 255 255;
+  --ink: 21 21 27;
+  --ink-2: 58 58 69;
+  --muted: 100 100 112;
+  --line: 227 221 206;
+  --line-strong: 207 199 179;
+  --cobalt: 17 15 255; /* GenLayer Kinetic Cobalt */
+  --cobalt-600: 12 10 214;
+  --cobalt-100: 219 219 255;
+  --cobalt-50: 240 240 255;
+  --brass: 166 124 46;
+  --brass-600: 128 92 24;
+  --brass-50: 250 243 226;
+  --ok: 14 138 79;
+  --ok-50: 230 246 236;
+  --bad: 198 40 40;
+  --bad-50: 252 234 234;
+  --warn: 178 106 0;
+  --warn-50: 255 241 220;
+  color-scheme: light;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    @apply bg-paper font-sans text-ink antialiased;
+    font-feature-settings: 'cv11', 'ss01';
+    background-image:
+      radial-gradient(1100px 520px at 85% -10%, rgb(var(--cobalt) / 0.07), transparent 60%),
+      radial-gradient(900px 480px at -10% 10%, rgb(var(--brass) / 0.08), transparent 60%),
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .3 0 0 0 0 .2 0 0 0 .05 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E");
+    background-attachment: fixed;
+    min-height: 100vh;
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-display text-ink;
+    font-variation-settings: 'opsz' 72;
+    letter-spacing: -0.015em;
+  }
+  ::selection {
+    background: rgb(var(--cobalt) / 0.2);
+  }
+  :focus-visible {
+    outline: 2px solid rgb(var(--cobalt));
+    outline-offset: 2px;
+    border-radius: 6px;
+  }
+  code,
+  kbd,
+  pre {
+    @apply font-mono;
+  }
+}
+
+@layer components {
+  .container-page {
+    @apply mx-auto w-full max-w-6xl px-4 sm:px-6 lg:px-8;
+  }
+
+  /* Ledger card: white sheet with a double rule, like a bound register. */
+  .card {
+    @apply relative rounded-2xl border border-line bg-surface shadow-card;
+  }
+  .card-ruled::before {
+    content: '';
+    position: absolute;
+    inset: 5px;
+    border-radius: 12px;
+    border: 1px solid rgb(var(--line) / 0.8);
+    pointer-events: none;
+  }
+  .card-pad {
+    @apply p-5 sm:p-6;
+  }
+  .panel {
+    @apply rounded-xl border border-line bg-paper-2/70;
+  }
+
+  .eyebrow {
+    @apply font-sans text-[11px] font-semibold uppercase tracking-[0.18em] text-brass-600;
+  }
+  .rule-ornament {
+    @apply flex items-center gap-3 text-brass;
+  }
+  .rule-ornament::before,
+  .rule-ornament::after {
+    content: '';
+    height: 1px;
+    flex: 1;
+    background: linear-gradient(90deg, transparent, rgb(var(--brass) / 0.55), transparent);
+  }
+
+  .btn {
+    @apply inline-flex select-none items-center justify-center gap-2 rounded-xl px-4 py-2.5 text-sm font-semibold transition
+      duration-150 disabled:cursor-not-allowed disabled:opacity-50;
+  }
+  .btn-primary {
+    @apply btn bg-cobalt text-white shadow-[0_1px_0_rgb(255_255_255/0.25)_inset,0_10px_24px_-12px_rgb(var(--cobalt)/0.7)]
+      hover:bg-cobalt-600 active:translate-y-px;
+  }
+  .btn-secondary {
+    @apply btn border border-line-strong bg-surface text-ink hover:border-cobalt/50 hover:text-cobalt;
+  }
+  .btn-ghost {
+    @apply btn text-ink-2 hover:bg-paper-2 hover:text-ink;
+  }
+  .btn-danger {
+    @apply btn border border-bad/30 bg-bad-50 text-bad hover:bg-bad/10;
+  }
+  .btn-brass {
+    @apply btn bg-brass text-white hover:bg-brass-600;
+  }
+  .btn-sm {
+    @apply px-3 py-1.5 text-[13px];
+  }
+
+  .input {
+    @apply w-full rounded-xl border border-line-strong bg-surface px-3.5 py-2.5 text-sm text-ink placeholder:text-muted/70
+      transition focus:border-cobalt focus:outline-none focus:ring-4 focus:ring-cobalt/10 disabled:bg-paper-2;
+  }
+  .input-mono {
+    @apply input font-mono text-[13px];
+  }
+  .label {
+    @apply mb-1.5 block text-[13px] font-semibold text-ink-2;
+  }
+  .hint {
+    @apply mt-1.5 text-xs leading-relaxed text-muted;
+  }
+  .field-error {
+    @apply mt-1.5 text-xs font-medium text-bad;
+  }
+
+  .badge {
+    @apply inline-flex items-center gap-1.5 rounded-full border px-2.5 py-0.5 text-[11px] font-semibold uppercase tracking-wider;
+  }
+
+  .prose-doc {
+    @apply text-[15px] leading-7 text-ink-2;
+  }
+  .prose-doc p {
+    @apply my-4;
+  }
+  .prose-doc h2 {
+    @apply mb-3 mt-12 scroll-mt-28 border-b border-line pb-2 text-[26px] font-semibold;
+  }
+  .prose-doc h3 {
+    @apply mb-2 mt-8 scroll-mt-28 text-xl font-semibold;
+  }
+  .prose-doc ul {
+    @apply my-4 list-disc space-y-1.5 pl-6 marker:text-brass;
+  }
+  .prose-doc ol {
+    @apply my-4 list-decimal space-y-1.5 pl-6 marker:font-semibold marker:text-cobalt;
+  }
+  .prose-doc a {
+    @apply font-medium text-cobalt underline decoration-cobalt/30 underline-offset-2 hover:decoration-cobalt;
+  }
+  .prose-doc code {
+    @apply rounded-md border border-line bg-paper-2 px-1.5 py-0.5 text-[13px] text-ink;
+  }
+  .prose-doc pre code {
+    @apply rounded-none border-0 bg-transparent p-0 text-inherit;
+  }
+  .prose-doc strong {
+    @apply font-semibold text-ink;
+  }
+}
+
+/* ------------------------------------------------------------------ motion */
+@keyframes hb-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@keyframes hb-spin-rev {
+  to {
+    transform: rotate(-360deg);
+  }
+}
+@keyframes hb-tick {
+  0%,
+  100% {
+    opacity: 0.18;
+    transform: scale(0.85);
+  }
+  12% {
+    opacity: 1;
+    transform: scale(1.15);
+  }
+  40% {
+    opacity: 0.35;
+    transform: scale(1);
+  }
+}
+@keyframes hb-shimmer {
+  from {
+    background-position: -200% 0;
+  }
+  to {
+    background-position: 200% 0;
+  }
+}
+@keyframes hb-float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+@keyframes hb-pulse-ring {
+  0% {
+    transform: scale(0.85);
+    opacity: 0.6;
+  }
+  100% {
+    transform: scale(1.7);
+    opacity: 0;
+  }
+}
+@keyframes hb-ledger {
+  0% {
+    transform: scaleX(0.1);
+    opacity: 0.3;
+  }
+  50% {
+    transform: scaleX(1);
+    opacity: 1;
+  }
+  100% {
+    transform: scaleX(0.1);
+    opacity: 0.3;
+  }
+}
+@keyframes hb-stamp {
+  0% {
+    transform: scale(2.2) rotate(-14deg);
+    opacity: 0;
+  }
+  55% {
+    transform: scale(0.94) rotate(-6deg);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1) rotate(-6deg);
+    opacity: 1;
+  }
+}
+@keyframes hb-dash {
+  to {
+    stroke-dashoffset: -400;
+  }
+}
+@keyframes hb-orbit {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.skeleton {
+  background: linear-gradient(90deg, rgb(var(--paper-2)) 25%, rgb(var(--paper-3) / 0.7) 37%, rgb(var(--paper-2)) 63%);
+  background-size: 200% 100%;
+  animation: hb-shimmer 1.6s ease-in-out infinite;
+  border-radius: 8px;
+}
+.stamp-in {
+  animation: hb-stamp 0.55s cubic-bezier(0.2, 0.9, 0.3, 1.2) both;
+}
+
+.hb-grid-bg {
+  background-image:
+    linear-gradient(rgb(var(--line) / 0.55) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(var(--line) / 0.55) 1px, transparent 1px);
+  background-size: 44px 44px;
+  mask-image: radial-gradient(70% 70% at 50% 40%, #000 30%, transparent 100%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}

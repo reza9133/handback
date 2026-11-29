@@ -1,0 +1,16 @@
+GenLayer brand colors
+
+Primary
+Kinetic Cobalt  #110FFF
+Carbon Void     #070707
+Ceramic Node    #F5F5F5
+
+System
+Success         #00FF66
+Error           #FF2B2B
+Chassis         #CACACA
+Asphalt         #606060
+Photon          #FFFFFF
+Graphite        #303030
+
+Questions: marketing@genlayer.com
